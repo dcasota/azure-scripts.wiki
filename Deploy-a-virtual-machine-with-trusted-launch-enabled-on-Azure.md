@@ -16,3 +16,8 @@ Step-by-step-guide deploy a virtual machine with trusted launch enabled
 https://docs.microsoft.com/en-us/azure/virtual-machines/trusted-launch-portal
 
 
+# Deploy a virtual machine
+To deploy a trusted launch vm there is a quickstart template https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2Fazure-quickstart-templates%2Fmaster%2Fquickstarts%2Fmicrosoft.compute%2Fvm-trustedlaunch-linux%2Fazuredeploy.json/createUIDefinitionUri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2Fazure-quickstart-templates%2Fmaster%2Fquickstarts%2Fmicrosoft.compute%2Fvm-trustedlaunch-linux%2FcreateUiDefinition.json
+
+
+
